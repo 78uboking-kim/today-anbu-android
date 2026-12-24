@@ -268,7 +268,7 @@ private fun HelperScreen(store: Store, speaker: Speaker) {
         selected = store.voiceOut,
         onClick = {
             val on = !store.voiceOut
-            store.setVoiceOut(on)
+            store.updateVoiceOut(on)
             if (!on) speaker.stop()
         },
         label = { Text("답을 소리로 읽어 주기", fontSize = 16.sp) },

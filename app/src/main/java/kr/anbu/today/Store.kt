@@ -26,7 +26,7 @@ class Store(context: Context) {
     var voiceOut by mutableStateOf(prefs.getBoolean("voiceOut", true))
         private set
 
-    fun setVoiceOut(value: Boolean) {
+    fun updateVoiceOut(value: Boolean) {
         voiceOut = value
         prefs.edit().putBoolean("voiceOut", value).apply()
     }
